@@ -1,2 +1,5 @@
 # order-service
-Order lifecycle management service
+
+> Order lifecycle management service
+
+**Team:** Commerce | **Language:** Java
